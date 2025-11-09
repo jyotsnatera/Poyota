@@ -1,0 +1,103 @@
+{
+  "top_picks": [
+    {
+      "rank": 1,
+      "trim_id": "camry-2025-se-hybrid-fwd",
+      "score": 86,
+      "msrp_usd": 29400,
+      "why": "Sedan body type preferred, good hybrid fuel economy for city, includes wireless Apple CarPlay and adaptive cruise control, AWD not met but drive use and price in range favor it, heated seats via package.",
+      "key_matches": [
+        "Sedan",
+        "hybrid",
+        "wireless_carplay",
+        "adaptive_cruise_control",
+        "heated_front_seats"
+      ],
+      "image": "https://www.edmunds.com/assets/m/cs/bltbbff540b92693b75/662030c5ad926e2c14a4ab9d/2025_Toyota_Camry_9_1600.jpg"
+    },
+    {
+      "rank": 2,
+      "trim_id": "camry-2025-xse-hybrid-fwd",
+      "score": 71,
+      "msrp_usd": 34600,
+      "why": "Sedan, hybrid, adaptive cruise control, good price fit, lacks wireless Apple CarPlay, AWD not met, sport tuned suspension for comfort.",
+      "key_matches": [
+        "Sedan",
+        "hybrid",
+        "adaptive_cruise_control"
+      ],
+      "image": "https://cdn.jdpower.com/ArticleImages/JDP_2025%20Toyota%20Camry%20XSE%20Ocean%20Gem%20Front%20Quarter%20View.jpg"
+    },
+    {
+      "rank": 3,
+      "trim_id": "prius-2025-limited-awd",
+      "score": 67,
+      "msrp_usd": 36970,
+      "why": "Hybrid and AWD fit usage; adaptive cruise control and heated front seats available but lacks wireless Apple CarPlay; hatchback body type less preferred than sedan.",
+      "key_matches": [
+        "hybrid",
+        "AWD",
+        "adaptive_cruise_control",
+        "heated_front_seats"
+      ],
+      "image": "https://www.usnews.com/object/image/00000192-df52-d088-af9b-dfd63a120000/01-usnpx-2025toyotaprius-angularfront-jms.jpg?update-time=1730323942152&size=responsiveGallery&format=webp"
+    },
+    {
+      "rank": 4,
+      "trim_id": "prius-2025-xle-awd",
+      "score": 63,
+      "msrp_usd": 32750,
+      "why": "Hybrid with AWD, adaptive cruise control, good MPG, heated steering wheel adds comfort; no wireless Apple CarPlay; hatchback lowers body type score.",
+      "key_matches": [
+        "hybrid",
+        "AWD",
+        "adaptive_cruise_control",
+        "heated_steering_wheel"
+      ],
+      "image": "https://hips.hearstapps.com/hmg-prod/images/2023-toyota-prius-front-three-quarters-in-motin-3-1670948359.jpg?crop=0.726xw:0.613xh;0.147xw,0.337xh&resize=1200:*"
+    },
+    {
+      "rank": 5,
+      "trim_id": "highlander-2025-limited-hybrid-awd",
+      "score": 61,
+      "msrp_usd": 48000,
+      "why": "SUV body type with AWD and hybrid powertrain suit use case and road conditions; includes panoramic roof and heated/ventilated seats for comfort; price is above preferred range penalty applied; wireless Apple CarPlay not listed.",
+      "key_matches": [
+        "SUV",
+        "hybrid",
+        "AWD",
+        "panoramic_roof",
+        "heated_and_ventilated_front_seats"
+      ],
+      "image": "https://media.ed.edmunds-media.com/toyota/grand-highlander-hybrid/2025/oem/2025_toyota_grand-highlander-hybrid_4dr-suv_max-limited_fq_oem_1_1600.jpg"
+    }
+  ],
+  "alternates": [
+    {
+      "trim_id": "rav4h-2025-xle-hybrid-awd",
+      "why": "Strong usage match with hybrid AWD SUV; price is well below preferred range; lacks wireless Apple CarPlay."
+    },
+    {
+      "trim_id": "rav4h-2025-limited-hybrid-awd",
+      "why": "Good SUV hybrid AWD matches; lacks wireless Apple CarPlay; price slightly below preferred range."
+    }
+  ],
+  "debug": {
+    "weights": {
+      "body_type": 30,
+      "price_fit": 20,
+      "use_case": 25,
+      "requested_features": 15,
+      "comfort_safety_extras": 10
+    },
+    "notes": [
+      "User prefers sedan and price $35k-$45k, but top sedan with wireless CarPlay is under price range.",
+      "AWD preferred for heavy rain/off-road, but no top sedan AWD with wireless CarPlay in inventory; AWD boosts score for SUVs and hatchbacks.",
+      "Wireless Apple CarPlay requested; only Camry SE Hybrid FWD has it explicitly.",
+      "Adaptive cruise control present in all listed trims.",
+      "Comfort extras enhanced score where heated seats or panoramic roof present but only partial matches found.",
+      "Price penalty applied for trims above $45k with a sharper penalty past $55k.",
+      "Sedan vs SUV balance in scoring weighted by user preference vs needs for usage and road conditions."
+    ]
+  }
+}

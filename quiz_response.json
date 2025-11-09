@@ -1,0 +1,38 @@
+{
+  "question_1": {
+    "question": "What kind of roads or conditions do you often drive in?",
+    "selected_options": [
+      "Heavy rain or storms",
+      "Rough terrain / off-road"
+    ],
+    "custom_answer": ""
+  },
+  "question_2": {
+    "question": "What do you mainly use your car for?",
+    "selected_options": [
+      "Outdoor or hobby trips"
+    ],
+    "custom_answer": "uber driver"
+  },
+  "question_3": {
+    "question": "What kind of vehicle fits your lifestyle and vibe best?",
+    "selected_options": [
+      "\ud83d\ude98 Sedan & elegant \u2013 refined, comfortable, and efficient for everyday drives"
+    ],
+    "custom_answer": ""
+  },
+  "question_4": {
+    "question": "Which features would make your driving experience better?",
+    "selected_options": [
+      "Wireless Apple CarPlay \u2013 easy connection without cables",
+      "Adaptive cruise control \u2013 less effort on long drives"
+    ],
+    "custom_answer": ""
+  },
+  "question_5": {
+    "question": "What is your MSRP price preference?",
+    "selected_options": [
+      "$35,000 - $45,000"
+    ]
+  }
+}
